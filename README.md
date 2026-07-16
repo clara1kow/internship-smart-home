@@ -5,12 +5,14 @@ The kit comes with an Arduino UNO and a lot of sensors, wires and a breadboard t
 
 [<img src="./pictures/elegoo_kit.png" width="250"/>](./pictures/elegoo_kit.png)
 
+Watch the [Youtube tutorial on Arduino basics](https://youtu.be/FsJuSoDJVqk?si=CxvUO_PX1WAHM7Um) to get started.
+
 ## Installation of Arduino IDE
 
 1. Download and install the Arduino IDE (Integrated Development Environment) from [their website](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE)
 2. Open the Arduino IDE
-3. Accept the installation of additional drivers.
-4. Download the instruction manual from [here](https://www.elegoo.com/blogs/arduino-projects/elegoo-uno-r3-project-the-most-complete-starter-kit-tutorial?srsltid=AfmBOoogTYMFc7i7W564M07mLfq127hzydpxZN306CdqOksJ-JI6Ovi9).
+3. Accept the installation of additional drivers
+4. Download the instruction manual from [here](https://www.elegoo.com/blogs/arduino-projects/elegoo-uno-r3-project-the-most-complete-starter-kit-tutorial?srsltid=AfmBOoogTYMFc7i7W564M07mLfq127hzydpxZN306CdqOksJ-JI6Ovi9)
 
 ## First example - Blinking LED (Lesson 2)
 
@@ -38,6 +40,7 @@ Make sure to assign the sensor inputs and outputs to free pins on the Arduino bo
     - Put the code for pushing the switch into a separate function `pushSwitch()`
     - Attach that function to an interrupt: `attachInterrupt(digitalPinToInterrupt(buttonApin),pushSwitch, FALLING);`
 - Lesson 12: Temperature and humidity
+    - [Youtube tutorial](https://youtu.be/NSZliRa4X_s?si=aZMpxVqi1d93-y1M)
     - Make sure to install the DHT library via the zip file before flashing (see lesson 1)
     - When merging with the rest of the code, make sure that the code of the RGB LED is non-blocking
 - Lesson 18: Water level detector
